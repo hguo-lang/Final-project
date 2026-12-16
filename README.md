@@ -1,14 +1,6 @@
-# Final-project
 students = []
 
 while True:
-    print("\nStudent Database")
-    print("1. Add a student")
-    print("2. View all students")
-    print("3. Search for a student")
-    print("4. Edit a student")
-    print("5. Exit")
-
     choice = input("Choose an option: ")
 
     if choice == "1":
@@ -40,9 +32,11 @@ while True:
 
         for student in students:
             if student["Student ID"] == student_id:
+                print("\nStudent Information:")
                 for key, value in student.items():
                     print(key + ": " + value)
                 found = True
+                break
 
         if not found:
             print("Student not found.")
@@ -64,6 +58,7 @@ while True:
 
                 print("Student information updated!")
                 found = True
+                break
 
         if not found:
             print("Student not found.")
